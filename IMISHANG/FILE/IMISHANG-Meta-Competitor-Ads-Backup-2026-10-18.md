@@ -1,9 +1,9 @@
 # IMISHANG｜Meta 竞争对手广告追踪备份
 
-- 更新日期：2026-12-01
+- 更新日期：2026-12-02
 - 用途：追踪 Facebook / Instagram 的 Meta 广告资料库赞助广告及素材、文案、投放跨度和营销角度。
 - 品牌：IMISHANG、AISEEHEAT、AISEE SIGNATURE；业务为美容、汗蒸、头疗、洗脚。
-- 当前记录：Dashboard 668 条广告编号（含本轮新增 34 条）；Markdown 备份累计引用 681 个不同 Meta ID（包含既有历史记录）。
+- 当前记录：Dashboard 674 条广告编号（含本轮新增 6 条）；Markdown 备份累计引用 687 个不同 Meta ID（包含既有历史记录）。
 - 版位口径：Meta 资料库未逐条明确显示 Facebook / Instagram 版位，因此表中标注“Meta（FB/IG未拆分）”。
 - 投放跨度：Meta 显示开始日期至最近确认日的估算跨度，不代表官方连续投放日数。
 
@@ -965,3 +965,20 @@ Ipoh 足疗关键词未核实到明确的足疗广告素材；这是本轮搜索
 | Estika Medispa Penang Bertam | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=2417027035499965)（素材未取得） | Meta检索标题：Jom book slot promosi ni；完整广告正文未取得。 | 待核实 / — | 2026-11-26 | 约6天（按Meta开始日期估算，截至2026-12-01） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 待核实（未取得可核实正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题明示促销；价格/条件仅按标题记录，详情待核实 | Bertam, Penang（页面名明确） | [ID 2417027035499965](https://www.facebook.com/ads/library/?id=2417027035499965) · ACTIVE |
 | Estika Medispa Penang Bertam | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=29788054650830488)（素材未取得） | Meta检索标题：NAK PROMOSI 2026；完整广告正文未取得。 | 待核实 / — | 2026-11-26 | 约6天（按Meta开始日期估算，截至2026-12-01） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 待核实（未取得可核实正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题明示促销；价格/条件仅按标题记录，详情待核实 | Bertam, Penang（页面名明确） | [ID 29788054650830488](https://www.facebook.com/ads/library/?id=29788054650830488) · ACTIVE |
 | Estika Medispa Penang Bertam | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=30444904525100004)（素材未取得） | Meta检索标题：Jom book slot promosi ni；完整广告正文未取得。 | 待核实 / — | 2026-11-26 | 约6天（按Meta开始日期估算，截至2026-12-01） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 待核实（未取得可核实正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题明示促销；价格/条件仅按标题记录，详情待核实 | Bertam, Penang（页面名明确） | [ID 30444904525100004](https://www.facebook.com/ads/library/?id=30444904525100004) · ACTIVE |
+
+
+## 2026-12-02 每日新增广告核查
+
+- 本轮新增：6 条（Penang 5、KL 1）；广告开始日期为 2026-12-01，均在 12 月 1 日上次核对后检索发现。Aglow Clinic 标题写明 Klang Valley，因此仅列为 KL 区域候选，具体 Kuala Lumpur 门店未核实。
+- Meta 未返回完整正文/原始素材文件；格式待核实，不标为 Video。标题中的 RM59 / promo 只按标题记录，细节待核实。Aglow 标题提及 Klang Valley 个性化皮肤护理。
+- Facebar / 安然精确名称查询未发现可确认的新广告。四区的头疗、汗蒸、足疗词未发现新增且地点明确的广告；Ipoh 足疗关键词无新增本地命中，只说明搜索词未命中，不代表没有竞争者。
+- 公开搜索信号不代表预算、转化或实际效果排名。
+
+| 品牌 | 广告 Preview | 广告文案/摘要 | 格式/时长 | Meta开始投放 | 持续天数 | 内容角度 | 顾客痛点 | 梦想/结果 | 解决方案 | 价格/Promotion | 地点 | Meta广告编号/状态 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Aglow Clinic | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=1723063726136301)（素材未取得） | Meta检索标题：Aesthetic Clinic in Klang Valley | Personalized Skin Treatments Malaysia - Aglow Clinic；完整广告正文未取得。 | 待核实 / — | 2026-12-01 | 约2天（按Meta开始日期估算，截至2026-12-02） | 个性化皮肤治疗诉求（仅按标题） | 待核实（未取得可核实广告正文） | 待核实（未取得可核实广告正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题未见明确优惠 | Klang Valley（广告标题明示；KL具体门店未核实） | [ID 1723063726136301](https://www.facebook.com/ads/library/?id=1723063726136301) · ACTIVE |
+| Estika Medispa Penang | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=2228407304690242)（素材未取得） | Meta检索标题：Wajah Sihat Berseri PROMO RM59；完整广告正文未取得。 | 待核实 / — | 2026-12-01 | 约2天（按Meta开始日期估算，截至2026-12-02） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 标题提及「Wajah Sihat Berseri PROMO RM59」；仅为标题用语，结果未核实 | 待核实（需打开Meta原始预览） | RM59；标题明示促销；价格/条件仅按标题记录，详情待核实 | Penang（页面名称明确） | [ID 2228407304690242](https://www.facebook.com/ads/library/?id=2228407304690242) · ACTIVE |
+| Estika Medispa Penang | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=1209026078455834)（素材未取得） | Meta检索标题：Inginkan Wajah yang licin & cantik；完整广告正文未取得。 | 待核实 / — | 2026-12-01 | 约2天（按Meta开始日期估算，截至2026-12-02） | 肌肤状态诉求（仅按Meta标题） | 待核实（未取得可核实广告正文） | 标题提及「Inginkan Wajah yang licin & cantik」；仅为标题用语，结果未核实 | 待核实（需打开Meta原始预览） | 标题未见价格；标题未见明确优惠 | Penang（页面名称明确） | [ID 1209026078455834](https://www.facebook.com/ads/library/?id=1209026078455834) · ACTIVE |
+| Estika Medispa Penang | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=1416929840459369)（素材未取得） | Meta检索标题：Wajah Sihat Berseri PROMO RM59；完整广告正文未取得。 | 待核实 / — | 2026-12-01 | 约2天（按Meta开始日期估算，截至2026-12-02） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 标题提及「Wajah Sihat Berseri PROMO RM59」；仅为标题用语，结果未核实 | 待核实（需打开Meta原始预览） | RM59；标题明示促销；价格/条件仅按标题记录，详情待核实 | Penang（页面名称明确） | [ID 1416929840459369](https://www.facebook.com/ads/library/?id=1416929840459369) · ACTIVE |
+| Estika Medispa Penang | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=4467677476819570)（素材未取得） | Meta检索标题：Wajah Sihat Berseri PROMO RM59；完整广告正文未取得。 | 待核实 / — | 2026-12-01 | 约2天（按Meta开始日期估算，截至2026-12-02） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 标题提及「Wajah Sihat Berseri PROMO RM59」；仅为标题用语，结果未核实 | 待核实（需打开Meta原始预览） | RM59；标题明示促销；价格/条件仅按标题记录，详情待核实 | Penang（页面名称明确） | [ID 4467677476819570](https://www.facebook.com/ads/library/?id=4467677476819570) · ACTIVE |
+| Estika Medispa Penang | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=1485824063503611)（素材未取得） | Meta检索标题：Wajah Sihat Berseri PROMO RM59；完整广告正文未取得。 | 待核实 / — | 2026-12-01 | 约2天（按Meta开始日期估算，截至2026-12-02） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 标题提及「Wajah Sihat Berseri PROMO RM59」；仅为标题用语，结果未核实 | 待核实（需打开Meta原始预览） | RM59；标题明示促销；价格/条件仅按标题记录，详情待核实 | Penang（页面名称明确） | [ID 1485824063503611](https://www.facebook.com/ads/library/?id=1485824063503611) · ACTIVE |
