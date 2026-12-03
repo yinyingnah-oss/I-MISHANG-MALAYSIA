@@ -1,9 +1,9 @@
 # IMISHANG｜Meta 竞争对手广告追踪备份
 
-- 更新日期：2026-12-02
+- 更新日期：2026-12-03
 - 用途：追踪 Facebook / Instagram 的 Meta 广告资料库赞助广告及素材、文案、投放跨度和营销角度。
 - 品牌：IMISHANG、AISEEHEAT、AISEE SIGNATURE；业务为美容、汗蒸、头疗、洗脚。
-- 当前记录：Dashboard 674 条广告编号（含本轮新增 6 条）；Markdown 备份累计引用 687 个不同 Meta ID（包含既有历史记录）。
+- 当前记录：Dashboard 680 条广告编号（含本轮新增 6 条）；Markdown 备份累计引用 693 个不同 Meta ID（包含既有历史记录）。
 - 版位口径：Meta 资料库未逐条明确显示 Facebook / Instagram 版位，因此表中标注“Meta（FB/IG未拆分）”。
 - 投放跨度：Meta 显示开始日期至最近确认日的估算跨度，不代表官方连续投放日数。
 
@@ -982,3 +982,19 @@ Ipoh 足疗关键词未核实到明确的足疗广告素材；这是本轮搜索
 | Estika Medispa Penang | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=1416929840459369)（素材未取得） | Meta检索标题：Wajah Sihat Berseri PROMO RM59；完整广告正文未取得。 | 待核实 / — | 2026-12-01 | 约2天（按Meta开始日期估算，截至2026-12-02） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 标题提及「Wajah Sihat Berseri PROMO RM59」；仅为标题用语，结果未核实 | 待核实（需打开Meta原始预览） | RM59；标题明示促销；价格/条件仅按标题记录，详情待核实 | Penang（页面名称明确） | [ID 1416929840459369](https://www.facebook.com/ads/library/?id=1416929840459369) · ACTIVE |
 | Estika Medispa Penang | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=4467677476819570)（素材未取得） | Meta检索标题：Wajah Sihat Berseri PROMO RM59；完整广告正文未取得。 | 待核实 / — | 2026-12-01 | 约2天（按Meta开始日期估算，截至2026-12-02） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 标题提及「Wajah Sihat Berseri PROMO RM59」；仅为标题用语，结果未核实 | 待核实（需打开Meta原始预览） | RM59；标题明示促销；价格/条件仅按标题记录，详情待核实 | Penang（页面名称明确） | [ID 4467677476819570](https://www.facebook.com/ads/library/?id=4467677476819570) · ACTIVE |
 | Estika Medispa Penang | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=1485824063503611)（素材未取得） | Meta检索标题：Wajah Sihat Berseri PROMO RM59；完整广告正文未取得。 | 待核实 / — | 2026-12-01 | 约2天（按Meta开始日期估算，截至2026-12-02） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 标题提及「Wajah Sihat Berseri PROMO RM59」；仅为标题用语，结果未核实 | 待核实（需打开Meta原始预览） | RM59；标题明示促销；价格/条件仅按标题记录，详情待核实 | Penang（页面名称明确） | [ID 1485824063503611](https://www.facebook.com/ads/library/?id=1485824063503611) · ACTIVE |
+
+
+## 2026-12-03 每日新增广告核查
+
+- 本轮新增 6 条候选在投广告：Johor / JB 2，Penang 1，KL 3，Ipoh 0。开始投放日在 12 月 2 日上次核对后；其中 Borneo 与 Luna 由 JB 头疗/Facial 搜索发现，但分店地点待核实；Kskin 由 KL Facial 搜索发现，页面只标 Malaysia，具体门店待核实。
+- Meta 未返回完整正文和素材文件；格式待核实，不标为 Video。Estika 标题明示 RM59 促销，其他记录无可核实价格/优惠。
+- 本轮四区头疗、汗蒸、足疗词未发现更多地点可核实的新服务广告；Ipoh 足疗搜索词无新增本地命中，不代表当地没有竞争者。Facebar / 安然精确名称查询未发现可确认的新广告。
+
+| 品牌 | 广告 Preview | 广告文案/摘要 | 格式/时长 | Meta开始投放 | 持续天数 | 内容角度 | 顾客痛点 | 梦想/结果 | 解决方案 | 价格/Promotion | 地点 | Meta广告编号/状态 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| borneomedispa | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=4414688472174662)（素材未取得） | Meta搜索未返回标题；完整广告正文未取得。 | 待核实 / — | 2026-12-03 | 约1天（按Meta开始日期估算，截至2026-12-03） | 待核实 | 待核实（未取得可核实广告正文） | 待核实（未取得可核实广告正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题未见明确优惠 | Johor Bahru facial关键词检索命中；页面对应分店未核实 | [ID 4414688472174662](https://www.facebook.com/ads/library/?id=4414688472174662) · ACTIVE |
+| Luna Scalp & Wellness 头疗中心 | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=2264713377812358)（素材未取得） | Meta搜索未返回标题；完整广告正文未取得。 | 待核实 / — | 2026-12-02 | 约2天（按Meta开始日期估算，截至2026-12-03） | 待核实 | 待核实（未取得可核实广告正文） | 待核实（未取得可核实广告正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题未见明确优惠 | Johor Bahru head spa关键词检索命中；门店地点待核实 | [ID 2264713377812358](https://www.facebook.com/ads/library/?id=2264713377812358) · ACTIVE |
+| Estika Medispa Penang | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=4546332868945888)（素材未取得） | Meta检索标题：Wajah Sihat Berseri PROMO RM59；完整广告正文未取得。 | 待核实 / — | 2026-12-02 | 约2天（按Meta开始日期估算，截至2026-12-03） | 价格促销（仅按Meta标题） | 待核实（未取得可核实广告正文） | 待核实（未取得可核实广告正文） | 待核实（需打开Meta原始预览） | RM59；标题明示促销；条件待核实 | Penang（页面名称明确） | [ID 4546332868945888](https://www.facebook.com/ads/library/?id=4546332868945888) · ACTIVE |
+| Kskin Facial Malaysia | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=1689528059568762)（素材未取得） | Meta搜索未返回标题；完整广告正文未取得。 | 待核实 / — | 2026-12-02 | 约2天（按Meta开始日期估算，截至2026-12-03） | 待核实 | 待核实（未取得可核实广告正文） | 待核实（未取得可核实广告正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题未见明确优惠 | KL facial关键词检索命中；具体门店待核实 | [ID 1689528059568762](https://www.facebook.com/ads/library/?id=1689528059568762) · ACTIVE |
+| Kskin Facial Malaysia | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=2603182803483200)（素材未取得） | Meta搜索未返回标题；完整广告正文未取得。 | 待核实 / — | 2026-12-02 | 约2天（按Meta开始日期估算，截至2026-12-03） | 待核实 | 待核实（未取得可核实广告正文） | 待核实（未取得可核实广告正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题未见明确优惠 | KL facial关键词检索命中；具体门店待核实 | [ID 2603182803483200](https://www.facebook.com/ads/library/?id=2603182803483200) · ACTIVE |
+| Kskin Facial Malaysia | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=1808015906930022)（素材未取得） | Meta搜索未返回标题；完整广告正文未取得。 | 待核实 / — | 2026-12-02 | 约2天（按Meta开始日期估算，截至2026-12-03） | 待核实 | 待核实（未取得可核实广告正文） | 待核实（未取得可核实广告正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题未见明确优惠 | KL facial关键词检索命中；具体门店待核实 | [ID 1808015906930022](https://www.facebook.com/ads/library/?id=1808015906930022) · ACTIVE |
