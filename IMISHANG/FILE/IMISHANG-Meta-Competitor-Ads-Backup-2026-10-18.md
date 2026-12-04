@@ -1,9 +1,9 @@
 # IMISHANG｜Meta 竞争对手广告追踪备份
 
-- 更新日期：2026-12-03
+- 更新日期：2026-12-04
 - 用途：追踪 Facebook / Instagram 的 Meta 广告资料库赞助广告及素材、文案、投放跨度和营销角度。
 - 品牌：IMISHANG、AISEEHEAT、AISEE SIGNATURE；业务为美容、汗蒸、头疗、洗脚。
-- 当前记录：Dashboard 680 条广告编号（含本轮新增 6 条）；Markdown 备份累计引用 693 个不同 Meta ID（包含既有历史记录）。
+- 当前记录：Dashboard 684 条广告编号（本轮新增 4 条）；Markdown 备份累计引用 697 个不同 Meta ID（包含既有历史记录）。
 - 版位口径：Meta 资料库未逐条明确显示 Facebook / Instagram 版位，因此表中标注“Meta（FB/IG未拆分）”。
 - 投放跨度：Meta 显示开始日期至最近确认日的估算跨度，不代表官方连续投放日数。
 
@@ -998,3 +998,19 @@ Ipoh 足疗关键词未核实到明确的足疗广告素材；这是本轮搜索
 | Kskin Facial Malaysia | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=1689528059568762)（素材未取得） | Meta搜索未返回标题；完整广告正文未取得。 | 待核实 / — | 2026-12-02 | 约2天（按Meta开始日期估算，截至2026-12-03） | 待核实 | 待核实（未取得可核实广告正文） | 待核实（未取得可核实广告正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题未见明确优惠 | KL facial关键词检索命中；具体门店待核实 | [ID 1689528059568762](https://www.facebook.com/ads/library/?id=1689528059568762) · ACTIVE |
 | Kskin Facial Malaysia | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=2603182803483200)（素材未取得） | Meta搜索未返回标题；完整广告正文未取得。 | 待核实 / — | 2026-12-02 | 约2天（按Meta开始日期估算，截至2026-12-03） | 待核实 | 待核实（未取得可核实广告正文） | 待核实（未取得可核实广告正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题未见明确优惠 | KL facial关键词检索命中；具体门店待核实 | [ID 2603182803483200](https://www.facebook.com/ads/library/?id=2603182803483200) · ACTIVE |
 | Kskin Facial Malaysia | [Meta 原始预览 ↗](https://www.facebook.com/ads/library/?id=1808015906930022)（素材未取得） | Meta搜索未返回标题；完整广告正文未取得。 | 待核实 / — | 2026-12-02 | 约2天（按Meta开始日期估算，截至2026-12-03） | 待核实 | 待核实（未取得可核实广告正文） | 待核实（未取得可核实广告正文） | 待核实（需打开Meta原始预览） | 标题未见价格；标题未见明确优惠 | KL facial关键词检索命中；具体门店待核实 | [ID 1808015906930022](https://www.facebook.com/ads/library/?id=1808015906930022) · ACTIVE |
+
+
+## 2026-12-04 例行检索新增
+
+- 本轮新增 4 条 Meta ACTIVE 广告记录：Penang 1 条、KL 3 条；Johor/JB 与 Ipoh 本轮未发现符合条件的新广告记录。搜索返回仅代表本轮关键词检索结果，不代表当地没有其他竞争者。
+- 广告素材文件和完整正文未取得，因此格式均标记“待核实”，不使用静态图冒充视频；需打开 Meta 原始资料库链接核查。Meta 搜索返回标题逐字记录；未提供的痛点/方案等不作推断。
+- 投放跨度按 Meta 开始日期至本次核对日估算，不代表真实连续投放或效果。
+
+| 品牌 | 广告 Preview | 广告文案/摘要 | 格式/时长 | META开始投放 | 持续天数 | 内容角度 | 顾客痛点 | 梦想/结果 | 解决方案 | 价格/Promotion | 地点 | Meta广告编号/状态 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Estika Medispa Penang | [Meta原始预览](https://www.facebook.com/ads/library/?id=1612521414250876)（素材未取得） | Meta 搜索标题：Wajah Sihat Berseri PROMO RM59 | 待核实 | 2026-12-03 | 约1天（按Meta开始日期估算，截至2026-12-04） | 促销/面部护理（依标题） | 待核实 | 待核实 | 待核实（需查看Meta原始预览） | RM59（标题明示）；PROMO（仅Estika标题明示；细则未取得） | Penang（页面名明确） | 1612521414250876 · ACTIVE（素材待原始预览复核） |
+| Be You Clinic | [Meta原始预览](https://www.facebook.com/ads/library/?id=1503526368318414)（素材未取得） | Meta 搜索标题：Porcelain Glow: Facial + Pico, RM399 | 待核实 | 2026-12-03 | 约1天（按Meta开始日期估算，截至2026-12-04） | 组合服务/价格（依标题） | 待核实 | 待核实 | 待核实（需查看Meta原始预览） | RM399（标题明示）；未核实 | Kuala Lumpur facial关键词检索命中；具体门店地点待核实 | 1503526368318414 · ACTIVE（素材待原始预览复核） |
+| Be You Clinic | [Meta原始预览](https://www.facebook.com/ads/library/?id=3367120087010289)（素材未取得） | Meta 搜索标题：Porcelain Glow: Facial + Pico, RM399 | 待核实 | 2026-12-03 | 约1天（按Meta开始日期估算，截至2026-12-04） | 组合服务/价格（依标题） | 待核实 | 待核实 | 待核实（需查看Meta原始预览） | RM399（标题明示）；未核实 | Kuala Lumpur facial关键词检索命中；具体门店地点待核实 | 3367120087010289 · ACTIVE（素材待原始预览复核） |
+| 博足堂甲洞 | [Meta原始预览](https://www.facebook.com/ads/library/?id=1517934746850484)（素材未取得） | Meta 搜索标题：🔥 甲洞必体验｜采耳＋足疗，舒服到不想走！ | 待核实 | 2026-12-03 | 约1天（按Meta开始日期估算，截至2026-12-04） | 地点/服务介绍（依标题） | 待核实 | 待核实 | 待核实（需查看Meta原始预览） | 未取得；未核实 | Kepong / 甲洞（页面/标题明示；归入KL地区） | 1517934746850484 · ACTIVE（素材待原始预览复核） |
+
+Meta搜索关键词：Johor Bahru、Penang、Kuala Lumpur、Ipoh 的英文/马来文/中文 Facial、Head Spa、Sauna/Steam、Foot Reflexology/足疗，以及 Facebar、Anran 品牌词。地区服务词命中不等于广告主的具体门店位置已核实。
