@@ -1,9 +1,9 @@
 # IMISHANG｜Meta 竞争对手广告追踪备份
 
-- 更新日期：2026-12-04
+- 更新日期：2026-12-05
 - 用途：追踪 Facebook / Instagram 的 Meta 广告资料库赞助广告及素材、文案、投放跨度和营销角度。
 - 品牌：IMISHANG、AISEEHEAT、AISEE SIGNATURE；业务为美容、汗蒸、头疗、洗脚。
-- 当前记录：Dashboard 684 条广告编号（本轮新增 4 条）；Markdown 备份累计引用 697 个不同 Meta ID（包含既有历史记录）。
+- 当前记录：Dashboard 688 条广告编号（本轮新增 4 条）；Markdown 备份累计引用 701 个不同 Meta ID（包含既有历史记录）。
 - 版位口径：Meta 资料库未逐条明确显示 Facebook / Instagram 版位，因此表中标注“Meta（FB/IG未拆分）”。
 - 投放跨度：Meta 显示开始日期至最近确认日的估算跨度，不代表官方连续投放日数。
 
@@ -1014,3 +1014,19 @@ Ipoh 足疗关键词未核实到明确的足疗广告素材；这是本轮搜索
 | 博足堂甲洞 | [Meta原始预览](https://www.facebook.com/ads/library/?id=1517934746850484)（素材未取得） | Meta 搜索标题：🔥 甲洞必体验｜采耳＋足疗，舒服到不想走！ | 待核实 | 2026-12-03 | 约1天（按Meta开始日期估算，截至2026-12-04） | 地点/服务介绍（依标题） | 待核实 | 待核实 | 待核实（需查看Meta原始预览） | 未取得；未核实 | Kepong / 甲洞（页面/标题明示；归入KL地区） | 1517934746850484 · ACTIVE（素材待原始预览复核） |
 
 Meta搜索关键词：Johor Bahru、Penang、Kuala Lumpur、Ipoh 的英文/马来文/中文 Facial、Head Spa、Sauna/Steam、Foot Reflexology/足疗，以及 Facebar、Anran 品牌词。地区服务词命中不等于广告主的具体门店位置已核实。
+
+
+## 2026-12-05 例行检索新增
+
+- 本轮新增 4 条 Meta ACTIVE 广告记录：Johor/JB 1 条、KL 3 条；Penang 与 Ipoh 本轮未发现符合条件的新广告记录。地区关键词搜索结果不代表竞争者全量。
+- 2 条 Be You Clinic 广告编号使用同一 Meta 标题；仅作为同一页面多个在投版本的公开信号记录，不代表业绩或排名。
+- 搜索仅返回页面名/部分标题；广告素材文件及完整正文未取得，所有新记录素材格式标记“待核实”，未取得并验证MP4，不标记为Video。未取得的痛点、梦想与促销条件均不推断。投放跨度为开始日期到本次核对日的估算。
+
+| 品牌 | 广告 Preview | 广告文案/摘要 | 格式/时长 | META开始投放 | 持续天数 | 内容角度 | 顾客痛点 | 梦想/结果 | 解决方案 | 价格/Promotion | 地点 | Meta广告编号/状态 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Belle Chante Medispa | [Meta原始预览](https://www.facebook.com/ads/library/?id=1142412472046677)（素材未取得） | Meta搜索未返回标题；完整广告正文未取得。 | 待核实 | 2026-12-05 | 约0–1天（按Meta开始日期估算，截至2026-12-05） | Facial类页面，经Johor Bahru facial关键词检索命中；具体门店地点待核实 | 待核实 | 待核实 | 待核实（未取得完整正文） | 未取得；条件待核实 | Johor / JB | 1142412472046677 · ACTIVE |
+| Asnah Beauty.Co HQ | [Meta原始预览](https://www.facebook.com/ads/library/?id=1178119861572649)（素材未取得） | Meta搜索未返回标题；完整广告正文未取得。 | 待核实 | 2026-12-04 | 约1–1天（按Meta开始日期估算，截至2026-12-05） | facial类搜索结果；Kuala Lumpur关键词检索命中，具体门店地点待核实 | 待核实 | 待核实 | 待核实（未取得完整正文） | 未取得；条件待核实 | KL | 1178119861572649 · ACTIVE |
+| Be You Clinic | [Meta原始预览](https://www.facebook.com/ads/library/?id=1348520814011566)（素材未取得） | Meta搜索标题：Porcelain Glow: Facial + Pico, RM399 | 待核实 | 2026-12-04 | 约1–1天（按Meta开始日期估算，截至2026-12-05） | 组合服务/价格（仅依标题）；Kuala Lumpur facial关键词命中，具体门店待核实 | 待核实 | 待核实 | Facial + Pico（标题明示） | RM399（标题明示）；条件待核实 | KL | 1348520814011566 · ACTIVE |
+| Be You Clinic | [Meta原始预览](https://www.facebook.com/ads/library/?id=1470845588461632)（素材未取得） | Meta搜索标题：Porcelain Glow: Facial + Pico, RM399 | 待核实 | 2026-12-04 | 约1–1天（按Meta开始日期估算，截至2026-12-05） | 组合服务/价格（仅依标题）；Kuala Lumpur facial关键词命中，具体门店待核实 | 待核实 | 待核实 | Facial + Pico（标题明示） | RM399（标题明示）；条件待核实 | KL | 1470845588461632 · ACTIVE |
+
+检索范围包括 Johor Bahru、Penang、Kuala Lumpur、Ipoh 的英文/马来文/中文 facial、head spa、sauna/steam、foot reflexology及相关服务词，并检查 Facebar/Anran 品牌词。地区关键词命中不等于该页面实际门店位置已验证。
