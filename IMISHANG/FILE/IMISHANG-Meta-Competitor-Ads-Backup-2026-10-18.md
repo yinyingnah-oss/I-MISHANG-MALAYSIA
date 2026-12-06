@@ -1,9 +1,9 @@
 # IMISHANG｜Meta 竞争对手广告追踪备份
 
-- 更新日期：2026-12-05
+- 更新日期：2026-12-06
 - 用途：追踪 Facebook / Instagram 的 Meta 广告资料库赞助广告及素材、文案、投放跨度和营销角度。
 - 品牌：IMISHANG、AISEEHEAT、AISEE SIGNATURE；业务为美容、汗蒸、头疗、洗脚。
-- 当前记录：Dashboard 688 条广告编号（本轮新增 4 条）；Markdown 备份累计引用 701 个不同 Meta ID（包含既有历史记录）。
+- 当前记录：Dashboard 689 条广告编号（本轮新增 1 条）；Markdown 备份累计引用 702 个不同 Meta ID（包含既有历史记录）。
 - 版位口径：Meta 资料库未逐条明确显示 Facebook / Instagram 版位，因此表中标注“Meta（FB/IG未拆分）”。
 - 投放跨度：Meta 显示开始日期至最近确认日的估算跨度，不代表官方连续投放日数。
 
@@ -1030,3 +1030,15 @@ Meta搜索关键词：Johor Bahru、Penang、Kuala Lumpur、Ipoh 的英文/马�
 | Be You Clinic | [Meta原始预览](https://www.facebook.com/ads/library/?id=1470845588461632)（素材未取得） | Meta搜索标题：Porcelain Glow: Facial + Pico, RM399 | 待核实 | 2026-12-04 | 约1–1天（按Meta开始日期估算，截至2026-12-05） | 组合服务/价格（仅依标题）；Kuala Lumpur facial关键词命中，具体门店待核实 | 待核实 | 待核实 | Facial + Pico（标题明示） | RM399（标题明示）；条件待核实 | KL | 1470845588461632 · ACTIVE |
 
 检索范围包括 Johor Bahru、Penang、Kuala Lumpur、Ipoh 的英文/马来文/中文 facial、head spa、sauna/steam、foot reflexology及相关服务词，并检查 Facebar/Anran 品牌词。地区关键词命中不等于该页面实际门店位置已验证。
+
+
+## 2026-12-06 例行检索新增
+
+- 本轮新增 1 条 Meta ACTIVE 搜索记录：Kuala Lumpur facial 关键词检索命中 SC Beauty Tech；页面名带 Beauty Tech，但广告主是否提供本地美容服务及实际地点未核实，暂列候选，不视为已确认竞争对手。Johor/JB、Penang、Ipoh 未发现符合条件的新记录。搜索词无结果不代表当地没有竞争者。
+- Meta 未返回广告标题，完整正文、素材、服务类别均未取得；素材格式待核实，未取得并验证 MP4，不标记为 Video。其余未提供字段均待核实。
+
+| 品牌 | 广告 Preview | 广告文案/摘要 | 格式/时长 | META开始投放 | 持续天数 | 内容角度 | 顾客痛点 | 梦想/结果 | 解决方案 | 价格/Promotion | 地点 | Meta广告编号/状态 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| SC Beauty Tech（候选；服务类型待核实） | [Meta原始预览](https://www.facebook.com/ads/library/?id=1503041571829519)（素材未取得） | Meta 未返回标题；正文未取得 | 待核实 | 2026-12-05 | 约1天（截至2026-12-06估算） | 待核实 | 待核实 | 待核实 | 待核实 | 未取得 | KL facial关键词检索命中；业务类型及具体地点待核实 | 1503041571829519 · ACTIVE |
+
+检索覆盖 Johor Bahru、Penang、Kuala Lumpur、Ipoh 的英文、马来文、中文 facial、head spa、sauna/steam、foot reflexology 及品牌词 Facebar、Anran。广告查询命中城市关键词并不等于实际门店地区已核实。
