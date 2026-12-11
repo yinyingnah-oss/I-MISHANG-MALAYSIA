@@ -1,9 +1,9 @@
 # IMISHANG｜Meta 竞争对手广告追踪备份
 
-- 更新日期：2026-12-07
+- 更新日期：2026-12-11
 - 用途：追踪 Facebook / Instagram 的 Meta 广告资料库赞助广告及素材、文案、投放跨度和营销角度。
 - 品牌：IMISHANG、AISEEHEAT、AISEE SIGNATURE；业务为美容、汗蒸、头疗、洗脚。
-- 当前记录：Dashboard 738 条广告编号（本轮新增 49 条）；Markdown 备份累计引用 751 个不同 Meta ID（包含既有历史记录）。
+- 当前记录：Dashboard 763 条广告编号（本轮新增 25 条）；Markdown 备份累计引用 776 个不同 Meta ID（包含既有历史记录）。
 - 版位口径：Meta 资料库未逐条明确显示 Facebook / Instagram 版位，因此表中标注“Meta（FB/IG未拆分）”。
 - 投放跨度：Meta 显示开始日期至最近确认日的估算跨度，不代表官方连续投放日数。
 
@@ -1101,3 +1101,38 @@ Meta搜索关键词：Johor Bahru、Penang、Kuala Lumpur、Ipoh 的英文/马�
 | MI Health and Beauty 蜜疗·采耳 | [Meta原始预览](https://www.facebook.com/ads/library/?id=1589532682908736)（素材未取得） | Meta未返回广告标题；完整广告正文未取得。 | 待核实 | 2026-10-12 | 约56天（按Meta开始日期估算，截至2026-12-07） | 待核实（标题及正文未取得） | 待核实 | 待核实 | 待核实 | 未取得；未取得 | KL关键词检索命中；实际门店/地区待核实 | 1589532682908736 · ACTIVE |
 | Jari Menari 393 Reflexology 武指足疗 | [Meta原始预览](https://www.facebook.com/ads/library/?id=1709567260270092)（素材未取得） | Meta未返回广告标题；完整广告正文未取得。 | 待核实 | 2026-08-06 | 约123天（按Meta开始日期估算，截至2026-12-07） | 待核实（标题及正文未取得） | 待核实 | 待核实 | 待核实 | 未取得；未取得 | KL关键词检索命中；实际门店/地区待核实 | 1709567260270092 · ACTIVE |
 | Bare Skin Facial + Laser Bar | [Meta原始预览](https://www.facebook.com/ads/library/?id=2150524702239596)（素材未取得） | Meta未返回广告标题；完整广告正文未取得。 | 待核实 | 2026-11-20 | 约17天（按Meta开始日期估算，截至2026-12-07） | 待核实（标题及正文未取得） | 待核实 | 待核实 | 待核实 | 未取得；未取得 | 地区未确认；仅品牌词检索命中 | 2150524702239596 · ACTIVE |
+
+## 2026-12-11 例行检索新增
+
+- 本轮新增 25 条 Meta ACTIVE 广告编号：Johor/JB 4 条、Penang 11 条、KL 5 条、Ipoh 5 条。跨地区关键词命中不代表页面实际门店地址已经核实。
+- 这是本轮新加入资料库的广告编号，不代表广告刚开始投放；多个编号/相似标题只作为公开投放信号，不代表真实效果或排名。
+- Meta未提供完整正文/原始素材文件的项目均如实标注待核实；未取得并验证MP4，不标记为Video。痛点、梦想/结果、方案等未提供字段不推断。
+- Ipoh 足疗关键词本轮没有新增匹配记录；搜索词无结果不代表当地没有竞争者。
+
+| 品牌 | 广告 Preview | 广告文案/摘要 | 格式/时长 | META开始投放 | 持续天数 | 内容角度 | 顾客痛点 | 梦想/结果 | 解决方案 | 价格/Promotion | 地点 | Meta广告编号/状态 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Yonsei Beauty | [Meta原始预览](https://www.facebook.com/ads/library/?id=1468183432040870)（素材未取得） | Meta未返回标题；完整广告正文未取得。 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 待核实（标题及正文未取得） | 待核实 | 待核实 | 待核实 | 未取得；未取得 | Johor/JB关键词检索命中；实际门店/地点待核实 | 1468183432040870 · ACTIVE |
+| Kskin Facial Malaysia | [Meta原始预览](https://www.facebook.com/ads/library/?id=1656866809259323)（素材未取得） | Meta未返回标题；完整广告正文未取得。 | 待核实 | 2026-12-09 | 约2天（按Meta开始日期估算，截至2026-12-11） | 待核实（标题及正文未取得） | 待核实 | 待核实 | 待核实 | 未取得；未取得 | Johor/JB关键词检索命中；实际门店/地点待核实 | 1656866809259323 · ACTIVE |
+| borneomedispa | [Meta原始预览](https://www.facebook.com/ads/library/?id=2608866246610514)（素材未取得） | Meta未返回标题；完整广告正文未取得。 | 待核实 | 2026-12-08 | 约3天（按Meta开始日期估算，截至2026-12-11） | 待核实（标题及正文未取得） | 待核实 | 待核实 | 待核实 | 未取得；未取得 | Johor/JB关键词检索命中；实际门店/地点待核实 | 2608866246610514 · ACTIVE |
+| Dermalene Skin Centre JB | [Meta原始预览](https://www.facebook.com/ads/library/?id=1575943670929200)（素材未取得） | Meta搜索标题：Instant Hydration, Instant Glow — Only at Dermalene Johor Bahru. | 待核实 | 2026-08-20 | 约113天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；未取得 | Johor/JB关键词检索命中；实际门店/地点待核实 | 1575943670929200 · ACTIVE |
+| Estika Medispa Penang Bertam | [Meta原始预览](https://www.facebook.com/ads/library/?id=1497703565879394)（素材未取得） | Meta搜索标题：NAK PROMOSI 2026 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Penang（页面名包含Penang；详细门店地址未核实） | 1497703565879394 · ACTIVE |
+| Estika Medispa Penang Bertam | [Meta原始预览](https://www.facebook.com/ads/library/?id=996323659858173)（素材未取得） | Meta搜索标题：NAK PROMOSI 2026 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Penang（页面名包含Penang；详细门店地址未核实） | 996323659858173 · ACTIVE |
+| Estika Medispa Penang Bertam | [Meta原始预览](https://www.facebook.com/ads/library/?id=1478602431060427)（素材未取得） | Meta搜索标题：NAK PROMOSI 2026 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Penang（页面名包含Penang；详细门店地址未核实） | 1478602431060427 · ACTIVE |
+| Estika Medispa Bayan Lepas | [Meta原始预览](https://www.facebook.com/ads/library/?id=947824834963867)（素材未取得） | Meta搜索标题：Inginkan Wajah yang licin & cantik | 待核实 | 2026-12-09 | 约2天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；未取得 | Penang（页面名包含Bayan Lepas；详细门店地址未核实） | 947824834963867 · ACTIVE |
+| Estika Medispa Penang | [Meta原始预览](https://www.facebook.com/ads/library/?id=1807237027238193)（素材未取得） | Meta搜索标题：Inginkan Wajah yang licin & cantik | 待核实 | 2026-12-09 | 约2天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；未取得 | Penang（页面名包含Penang；详细门店地址未核实） | 1807237027238193 · ACTIVE |
+| Estika Medispa Penang Bertam | [Meta原始预览](https://www.facebook.com/ads/library/?id=4360852047501060)（素材未取得） | Meta搜索标题：Jom book slot promosi ni | 待核实 | 2026-12-07 | 约4天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Penang（页面名包含Penang；详细门店地址未核实） | 4360852047501060 · ACTIVE |
+| Estika Medispa Penang | [Meta原始预览](https://www.facebook.com/ads/library/?id=1211771297853844)（素材未取得） | Meta搜索标题：Wajah Sihat Berseri PROMO RM59 | 待核实 | 2026-12-07 | 约4天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Penang（页面名包含Penang；详细门店地址未核实） | 1211771297853844 · ACTIVE |
+| Estika Medispa Penang | [Meta原始预览](https://www.facebook.com/ads/library/?id=1674536654351510)（素材未取得） | Meta搜索标题：Wajah Sihat Berseri PROMO RM59 | 待核实 | 2026-12-07 | 约4天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Penang（页面名包含Penang；详细门店地址未核实） | 1674536654351510 · ACTIVE |
+| Estika Medispa Penang | [Meta原始预览](https://www.facebook.com/ads/library/?id=1691677805690186)（素材未取得） | Meta搜索标题：Wajah Sihat Berseri PROMO RM59 | 待核实 | 2026-12-07 | 约4天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Penang（页面名包含Penang；详细门店地址未核实） | 1691677805690186 · ACTIVE |
+| Estika Medispa Penang | [Meta原始预览](https://www.facebook.com/ads/library/?id=1024344297391403)（素材未取得） | Meta搜索标题：Wajah Sihat Berseri PROMO RM59 | 待核实 | 2026-12-07 | 约4天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Penang（页面名包含Penang；详细门店地址未核实） | 1024344297391403 · ACTIVE |
+| Head Spa Aura | [Meta原始预览](https://www.facebook.com/ads/library/?id=1000288982720903)（素材未取得） | Meta未返回标题；完整广告正文未取得。 | 待核实 | 2026-12-09 | 约2天（按Meta开始日期估算，截至2026-12-11） | 待核实（标题及正文未取得） | 待核实 | 待核实 | 待核实 | 未取得；未取得 | Penang关键词检索命中；实际门店/地点待核实 | 1000288982720903 · ACTIVE |
+| Jo Beauty Aesthetic | [Meta原始预览](https://www.facebook.com/ads/library/?id=1152512880982183)（素材未取得） | Meta搜索标题：✨ AGE BACKWARDS. CONFIDENCE FOR YEARS.年龄可以增长，状态不必妥协！ | 待核实 | 2026-11-23 | 约18天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；未取得 | KL关键词检索命中；实际门店/地点待核实 | 1152512880982183 · ACTIVE |
+| V Medical Clinic Malaysia | [Meta原始预览](https://www.facebook.com/ads/library/?id=1015300850931889)（素材未取得） | Meta搜索标题：🎁 Promosi Hebat RM88 \| Pico Laser by Doktor (PERCUMA Signature Facial + Mask) 🎁 | 待核实 | 2026-05-24 | 约201天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | KL关键词检索命中；实际门店/地点待核实 | 1015300850931889 · ACTIVE |
+| V Medical Clinic Malaysia | [Meta原始预览](https://www.facebook.com/ads/library/?id=1226249322804274)（素材未取得） | Meta搜索标题：🎁 RM88 Super Promo \| Pico Laser by Doctors (FREE Signature Facial + Mask)  🎁 | 待核实 | 2026-04-27 | 约228天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | KL关键词检索命中；实际门店/地点待核实 | 1226249322804274 · ACTIVE |
+| Viva Spa | [Meta原始预览](https://www.facebook.com/ads/library/?id=1140610058852620)（素材未取得） | Meta搜索标题：技师已经准备好👄 | 待核实 | 2026-12-09 | 约2天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；未取得 | KL关键词检索命中；实际门店/地点待核实 | 1140610058852620 · ACTIVE |
+| DR ANA Wellness Ipoh | [Meta原始预览](https://www.facebook.com/ads/library/?id=1348606000697653)（素材未取得） | Meta搜索标题：2 Facial RM99 + 4 FREE Treats! 😍 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Ipoh（页面名明确） | 1348606000697653 · ACTIVE |
+| DR ANA Wellness Ipoh | [Meta原始预览](https://www.facebook.com/ads/library/?id=4357795544459015)（素材未取得） | Meta搜索标题：2 Facial RM99 + 4 FREE Treats! 😍 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Ipoh（页面名明确） | 4357795544459015 · ACTIVE |
+| DR ANA Wellness Ipoh | [Meta原始预览](https://www.facebook.com/ads/library/?id=2253886481865847)（素材未取得） | Meta搜索标题：2 Facial RM99 + 4 FREE Treats! 😍 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Ipoh（页面名明确） | 2253886481865847 · ACTIVE |
+| DR ANA Wellness Ipoh | [Meta原始预览](https://www.facebook.com/ads/library/?id=1355030593344634)（素材未取得） | Meta搜索标题：2 Facial RM99 + 4 FREE Treats! 😍 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Ipoh（页面名明确） | 1355030593344634 · ACTIVE |
+| DR ANA Wellness Ipoh | [Meta原始预览](https://www.facebook.com/ads/library/?id=1112546591796008)（素材未取得） | Meta搜索标题：2 Facial RM99 + 4 FREE Treats! 😍 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Ipoh（页面名明确） | 1112546591796008 · ACTIVE |
+| Queen's Avenue Clinic Cheras | [Meta原始预览](https://www.facebook.com/ads/library/?id=1116443747888664)（素材未取得） | Meta搜索标题：Queen's Avenue Clinic Cheras \| (Eye) CNY Promo 2027 \| (Ellansé) CNY Promo 2027 \| (KBooster) CNY Promo 2027 \| (Sylfirm X) CNY Promo 2027 \| (Sylfirm X Packages) CNY Promo 2027 \| (Lenisna) CNY Promo 2027 \| (Face Lift) CNY Promo 2027 \| (Filler) CNY Promo 2027 | 待核实 | 2026-12-07 | 约4天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | KL搜索命中；页面名提及Cheras;具体门店/州属待核实 | 1116443747888664 · ACTIVE |
