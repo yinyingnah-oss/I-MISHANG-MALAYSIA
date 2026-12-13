@@ -1,9 +1,9 @@
 # IMISHANG｜Meta 竞争对手广告追踪备份
 
-- 更新日期：2026-12-11
+- 更新日期：2026-12-13
 - 用途：追踪 Facebook / Instagram 的 Meta 广告资料库赞助广告及素材、文案、投放跨度和营销角度。
 - 品牌：IMISHANG、AISEEHEAT、AISEE SIGNATURE；业务为美容、汗蒸、头疗、洗脚。
-- 当前记录：Dashboard 763 条广告编号（本轮新增 25 条）；Markdown 备份累计引用 776 个不同 Meta ID（包含既有历史记录）。
+- 当前记录：Dashboard 768 条广告编号（本轮新增 5 条）；Markdown 备份累计引用 781 个不同 Meta ID（包含既有历史记录）。
 - 版位口径：Meta 资料库未逐条明确显示 Facebook / Instagram 版位，因此表中标注“Meta（FB/IG未拆分）”。
 - 投放跨度：Meta 显示开始日期至最近确认日的估算跨度，不代表官方连续投放日数。
 
@@ -1136,3 +1136,17 @@ Meta搜索关键词：Johor Bahru、Penang、Kuala Lumpur、Ipoh 的英文/马�
 | DR ANA Wellness Ipoh | [Meta原始预览](https://www.facebook.com/ads/library/?id=1355030593344634)（素材未取得） | Meta搜索标题：2 Facial RM99 + 4 FREE Treats! 😍 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Ipoh（页面名明确） | 1355030593344634 · ACTIVE |
 | DR ANA Wellness Ipoh | [Meta原始预览](https://www.facebook.com/ads/library/?id=1112546591796008)（素材未取得） | Meta搜索标题：2 Facial RM99 + 4 FREE Treats! 😍 | 待核实 | 2026-12-10 | 约1天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | Ipoh（页面名明确） | 1112546591796008 · ACTIVE |
 | Queen's Avenue Clinic Cheras | [Meta原始预览](https://www.facebook.com/ads/library/?id=1116443747888664)（素材未取得） | Meta搜索标题：Queen's Avenue Clinic Cheras \| (Eye) CNY Promo 2027 \| (Ellansé) CNY Promo 2027 \| (KBooster) CNY Promo 2027 \| (Sylfirm X) CNY Promo 2027 \| (Sylfirm X Packages) CNY Promo 2027 \| (Lenisna) CNY Promo 2027 \| (Face Lift) CNY Promo 2027 \| (Filler) CNY Promo 2027 | 待核实 | 2026-12-07 | 约4天（按Meta开始日期估算，截至2026-12-11） | 仅记录Meta搜索标题；未取得完整文案 | 待核实 | 待核实 | 待核实 | 未取得；标题含促销词；细则未取得 | KL搜索命中；页面名提及Cheras;具体门店/州属待核实 | 1116443747888664 · ACTIVE |
+
+## 2026-12-13 例行检索新增
+
+- 新增 5 条 Meta ACTIVE 广告编号：KL 2 条、Ipoh 3 条；Johor/JB 与 Penang 本轮没有符合条件的新记录。地区关键词命中不等于广告主的具体门店地址已核实。
+- Joliebeauty 两条广告编号使用同一标题，仅作为公开投放信号；标题中的评分没有独立核实。New York Skin Solutions Malaysia 三个广告编号展示Facial免费赠品标题，条件待核实。
+- 素材与完整正文未取得，格式待核实；未取得并验证MP4，不标记为Video。未提供的痛点等信息不推断。
+
+| 品牌 | 广告 Preview | 广告文案/摘要 | 格式/时长 | META开始投放 | 持续天数 | 内容角度 | 顾客痛点 | 梦想/结果 | 解决方案 | 价格/Promotion | 地点 | Meta广告编号/状态 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Joliebeauty | [Meta原始预览](https://www.facebook.com/ads/library/?id=1059631119841106)（素材未取得） | Meta搜索标题：4.5/5 ⭐️ (87.244 customers have rated high quality at Jolie Beauty) | 待核实 | 2026-12-12 | 约1天（按Meta开始日期估算，截至2026-12-13） | 标题提及评分（未独立核实） | 待核实 | 待核实 | 待核实（完整正文未取得） | 未取得；未取得 | KL facial关键词检索命中；实际门店/地区待核实 | 1059631119841106 · ACTIVE |
+| Joliebeauty | [Meta原始预览](https://www.facebook.com/ads/library/?id=1177035708196374)（素材未取得） | Meta搜索标题：4.5/5 ⭐️ (87.244 customers have rated high quality at Jolie Beauty) | 待核实 | 2026-12-12 | 约1天（按Meta开始日期估算，截至2026-12-13） | 标题提及评分（未独立核实） | 待核实 | 待核实 | 待核实（完整正文未取得） | 未取得；未取得 | KL facial关键词检索命中；实际门店/地区待核实 | 1177035708196374 · ACTIVE |
+| New York Skin Solutions Malaysia | [Meta原始预览](https://www.facebook.com/ads/library/?id=2824733074591022)（素材未取得） | Meta搜索标题：🎁 𝗙𝗥𝗘𝗘 1 Professional Facial Treatment + Hydro Perfect Set | 待核实 | 2026-12-12 | 约1天（按Meta开始日期估算，截至2026-12-13） | 标题明示免费Facial/赠品，细则未取得 | 待核实 | 待核实 | Facial Treatment + Hydro Perfect Set（依标题） | 未取得；FREE（标题明示；适用条件待核实） | Ipoh facial关键词检索命中；实际门店/地区待核实 | 2824733074591022 · ACTIVE |
+| New York Skin Solutions Malaysia | [Meta原始预览](https://www.facebook.com/ads/library/?id=2728132127641203)（素材未取得） | Meta搜索标题：FREE 1x Skin Cell Facial Treatment +1 Set of Perfect Set | 待核实 | 2026-12-12 | 约1天（按Meta开始日期估算，截至2026-12-13） | 标题明示免费Facial/赠品，细则未取得 | 待核实 | 待核实 | Facial Treatment + Hydro Perfect Set（依标题） | 未取得；FREE（标题明示；适用条件待核实） | Ipoh facial关键词检索命中；实际门店/地区待核实 | 2728132127641203 · ACTIVE |
+| New York Skin Solutions Malaysia | [Meta原始预览](https://www.facebook.com/ads/library/?id=1894341565241952)（素材未取得） | Meta搜索标题：FREE 1x Skin Cell Facial Treatment +1 Set of Perfect Set | 待核实 | 2026-12-12 | 约1天（按Meta开始日期估算，截至2026-12-13） | 标题明示免费Facial/赠品，细则未取得 | 待核实 | 待核实 | Facial Treatment + Hydro Perfect Set（依标题） | 未取得；FREE（标题明示；适用条件待核实） | Ipoh facial关键词检索命中；实际门店/地区待核实 | 1894341565241952 · ACTIVE |
