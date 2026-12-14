@@ -1,9 +1,9 @@
 # IMISHANG｜Meta 竞争对手广告追踪备份
 
-- 更新日期：2026-12-13
+- 更新日期：2026-12-14
 - 用途：追踪 Facebook / Instagram 的 Meta 广告资料库赞助广告及素材、文案、投放跨度和营销角度。
 - 品牌：IMISHANG、AISEEHEAT、AISEE SIGNATURE；业务为美容、汗蒸、头疗、洗脚。
-- 当前记录：Dashboard 768 条广告编号（本轮新增 5 条）；Markdown 备份累计引用 781 个不同 Meta ID（包含既有历史记录）。
+- 当前记录：Dashboard 769 条广告编号（本轮新增 1 条）；Markdown 备份累计引用 782 个不同 Meta ID（包含既有历史记录）。
 - 版位口径：Meta 资料库未逐条明确显示 Facebook / Instagram 版位，因此表中标注“Meta（FB/IG未拆分）”。
 - 投放跨度：Meta 显示开始日期至最近确认日的估算跨度，不代表官方连续投放日数。
 
@@ -1150,3 +1150,14 @@ Meta搜索关键词：Johor Bahru、Penang、Kuala Lumpur、Ipoh 的英文/马�
 | New York Skin Solutions Malaysia | [Meta原始预览](https://www.facebook.com/ads/library/?id=2824733074591022)（素材未取得） | Meta搜索标题：🎁 𝗙𝗥𝗘𝗘 1 Professional Facial Treatment + Hydro Perfect Set | 待核实 | 2026-12-12 | 约1天（按Meta开始日期估算，截至2026-12-13） | 标题明示免费Facial/赠品，细则未取得 | 待核实 | 待核实 | Facial Treatment + Hydro Perfect Set（依标题） | 未取得；FREE（标题明示；适用条件待核实） | Ipoh facial关键词检索命中；实际门店/地区待核实 | 2824733074591022 · ACTIVE |
 | New York Skin Solutions Malaysia | [Meta原始预览](https://www.facebook.com/ads/library/?id=2728132127641203)（素材未取得） | Meta搜索标题：FREE 1x Skin Cell Facial Treatment +1 Set of Perfect Set | 待核实 | 2026-12-12 | 约1天（按Meta开始日期估算，截至2026-12-13） | 标题明示免费Facial/赠品，细则未取得 | 待核实 | 待核实 | Facial Treatment + Hydro Perfect Set（依标题） | 未取得；FREE（标题明示；适用条件待核实） | Ipoh facial关键词检索命中；实际门店/地区待核实 | 2728132127641203 · ACTIVE |
 | New York Skin Solutions Malaysia | [Meta原始预览](https://www.facebook.com/ads/library/?id=1894341565241952)（素材未取得） | Meta搜索标题：FREE 1x Skin Cell Facial Treatment +1 Set of Perfect Set | 待核实 | 2026-12-12 | 约1天（按Meta开始日期估算，截至2026-12-13） | 标题明示免费Facial/赠品，细则未取得 | 待核实 | 待核实 | Facial Treatment + Hydro Perfect Set（依标题） | 未取得；FREE（标题明示；适用条件待核实） | Ipoh facial关键词检索命中；实际门店/地区待核实 | 1894341565241952 · ACTIVE |
+
+
+## 2026-12-14 例行检索新增
+
+- 新增 1 条 Meta ACTIVE 广告编号：KL 1 条（Joliebeauty）。广告标题与此前记录中的标题一致，另一个广告编号作为同一页面多版本的公开信号；标题中的评分未独立核实。
+- Johor/JB、Penang、Ipoh 本轮没有符合条件的新记录。Penang关键词命中的 Estika Medispa Sungai Petani 页面位于目标区域之外，未计入Penang记录。
+- 新记录素材与完整正文未取得，格式待核实；未取得并验证MP4，不标记为Video。痛点、梦想/结果、方案等不推断。
+
+| 品牌 | 广告 Preview | 广告文案/摘要 | 格式/时长 | META开始投放 | 持续天数 | 内容角度 | 顾客痛点 | 梦想/结果 | 解决方案 | 价格/Promotion | 地点 | Meta广告编号/状态 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Joliebeauty | [Meta原始预览](https://www.facebook.com/ads/library/?id=1529038362422228)（素材未取得） | Meta搜索标题：4.5/5 ⭐️ (87.244 customers have rated high quality at Jolie Beauty) | 待核实 | 2026-12-12 | 约2天（按Meta开始日期估算，截至2026-12-14） | 标题提及评分（未独立核实） | 待核实 | 待核实 | 待核实 | 未取得 | KL facial关键词检索命中；实际门店/地点待核实 | 1529038362422228 · ACTIVE |
