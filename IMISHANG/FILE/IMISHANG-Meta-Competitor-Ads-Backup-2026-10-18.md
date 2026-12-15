@@ -1,9 +1,9 @@
 # IMISHANG｜Meta 竞争对手广告追踪备份
 
-- 更新日期：2026-12-14
+- 更新日期：2026-12-15
 - 用途：追踪 Facebook / Instagram 的 Meta 广告资料库赞助广告及素材、文案、投放跨度和营销角度。
 - 品牌：IMISHANG、AISEEHEAT、AISEE SIGNATURE；业务为美容、汗蒸、头疗、洗脚。
-- 当前记录：Dashboard 769 条广告编号（本轮新增 1 条）；Markdown 备份累计引用 782 个不同 Meta ID（包含既有历史记录）。
+- 当前记录：Dashboard 771 条广告编号（本轮新增 2 条）；Markdown 备份累计引用 784 个不同 Meta ID（包含既有历史记录）。
 - 版位口径：Meta 资料库未逐条明确显示 Facebook / Instagram 版位，因此表中标注“Meta（FB/IG未拆分）”。
 - 投放跨度：Meta 显示开始日期至最近确认日的估算跨度，不代表官方连续投放日数。
 
@@ -1161,3 +1161,16 @@ Meta搜索关键词：Johor Bahru、Penang、Kuala Lumpur、Ipoh 的英文/马�
 | 品牌 | 广告 Preview | 广告文案/摘要 | 格式/时长 | META开始投放 | 持续天数 | 内容角度 | 顾客痛点 | 梦想/结果 | 解决方案 | 价格/Promotion | 地点 | Meta广告编号/状态 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Joliebeauty | [Meta原始预览](https://www.facebook.com/ads/library/?id=1529038362422228)（素材未取得） | Meta搜索标题：4.5/5 ⭐️ (87.244 customers have rated high quality at Jolie Beauty) | 待核实 | 2026-12-12 | 约2天（按Meta开始日期估算，截至2026-12-14） | 标题提及评分（未独立核实） | 待核实 | 待核实 | 待核实 | 未取得 | KL facial关键词检索命中；实际门店/地点待核实 | 1529038362422228 · ACTIVE |
+
+
+## 2026-12-15 例行检索新增
+
+- 新增 2 条 Meta ACTIVE 广告编号：Johor/JB 1 条、KL 1 条；Penang、Ipoh 本轮未发现符合条件的新编号。内容变更 0 条。
+- Luna Scalp & Wellness 头疗中心：Meta搜索标题未返回，Johor Bahru head spa关键词命中；实际分店地点待核实。
+- Queen's Avenue Clinic Cheras：标题列出 CNY 2027 项目，Meta开始日期 2026-12-14；页面名提及 Cheras，具体地址/州属待核实。标题项目并不说明具体价格或促销条件。
+- 素材文件与完整正文未取得，格式待核实；未取得并验证MP4，不标记为Video。痛点、梦想/结果、方案等不推断。
+
+| 品牌 | 广告 Preview | 广告文案/摘要 | 格式/时长 | META开始投放 | 持续天数 | 内容角度 | 顾客痛点 | 梦想/结果 | 解决方案 | 价格/Promotion | 地点 | Meta广告编号/状态 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Luna Scalp & Wellness 头疗中心 | [Meta原始预览](https://www.facebook.com/ads/library/?id=1149846211119337)（素材未取得） | Meta未返回标题；完整广告正文未取得。 | 待核实 | 2026-12-14 | 约1天（按Meta开始日期估算，截至2026-12-15） | 待核实（标题及完整正文未取得） | 待核实 | 待核实 | 待核实 | 未取得；未取得 | Johor/JB head spa关键词检索命中；具体分店地点待核实 | 1149846211119337 · ACTIVE |
+| Queen's Avenue Clinic Cheras | [Meta原始预览](https://www.facebook.com/ads/library/?id=2204214463517096)（素材未取得） | Meta搜索标题：Queen's Avenue Clinic Cheras \| (Eye) CNY Promo 2027 \| (Ellansé) CNY Promo 2027 \| (KBooster) CNY Promo 2027 \| (Sylfirm X) CNY Promo 2027 \| (Sylfirm X Packages) CNY Promo 2027 \| (Lenisna) CNY Promo 2027 \| (Face Lift) CNY Promo 2027 \| (Filler) CNY Promo 2027 | 待核实 | 2026-12-14 | 约1天（按Meta开始日期估算，截至2026-12-15） | 仅记录Meta搜索标题；正文未取得 | 待核实 | 待核实 | 待核实 | 未取得；标题列出CNY 2027促销项目；条件/价格待核实 | Cheras（页面名明确）；实际地址/州属待核实 | 2204214463517096 · ACTIVE |
